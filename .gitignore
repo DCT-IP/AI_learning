@@ -118,3 +118,7 @@ desktop.ini
 *.bak
 *.log
 .cache/
+
+
+# AI coding agent / local tooling
+.github/modernize/
